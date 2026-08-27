@@ -24,7 +24,7 @@ A modern, beautiful todo-list application built with HTML, CSS, and JavaScript.
 
 - HTML5
 - CSS3 
-- Vanilla JavaScript (DOM manipulation)
+- JavaScript 
 - LocalStorage API
 
 ## Live Demo
